@@ -4,25 +4,24 @@ Our components are organized as follows:
   * Root
     * App
       * NavBar
-      * (main component goes here)
+      * RootComponent
       * Footer
-The following routes, defined in App, will render components between NavBar and Footer.
-
   * /
     * Splash
   * /login
     * SessionForm
   * /signup
     * SessionForm
-  * /movies
-    * MovieIndex
-      * MovieIndexItem
   * /users/:userId
     * ProfileComponent
   * /users/:userId/myList
     * MyListIndex
       * MyListIndexItem
-      * MyListIndexItemEdit
+ * /users/:userId/myList/edit
+      * MyListform
   * /movies/:movieId
     * MovieShow
+  * /movies
+    * MovieIndex
+      * MovieIndexItem
 ***
