@@ -33,9 +33,18 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## myListItem
+|column name|data type| details|
+|-|-|-|
+|id|integer|not null, primary key|
+|list_id|integer|not null|
 |movie_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
 
 ## likes
 |column name|data type| details|
