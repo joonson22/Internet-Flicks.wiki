@@ -3,7 +3,7 @@ Netflix, a Netflix clone, is a video streaming platform that hosts movies for us
 ### 2. New account creation, login, and guest/demo login (2 days)
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
-  * Users can't use certain features without logging in (creating chirps & likes)
+  * Users can't use certain features without logging in
 ### 3. Display Videos (2 days)
   * Save videos using host streaming service such as AWS
   * Make sure video player works on all websites
