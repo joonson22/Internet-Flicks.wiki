@@ -15,4 +15,4 @@ Netflix, a Netflix clone, is a video streaming platform that hosts movies for us
   * Implement search bar functionality to look up by genre or movie titles
 ### 6. MyList (1 day)
   * Users can add and remove movies from their personal list
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README (0.5 days)
