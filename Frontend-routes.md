@@ -20,7 +20,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `MyListIndex`
       * `MyListIndexItem`
  * `/users/:userId/myList/edit`
-      * `MyListDorm`
+      * `MyListForm`
   * `/movies/:movieId`
     * `MovieShow`
   * `/movies`
