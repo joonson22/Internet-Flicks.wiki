@@ -28,25 +28,25 @@
 - index on `title`
 
 
-## `myList`
+## `my_list`
 |column name|data type| details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`user_id`|integer|not null, indexed|
+|`user_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - `user_id` references `users`
 - index on `user_id, unique: true`
 
-## `myListItem`
+## `my_list_item`
 |column name|data type| details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`list_id`|integer|not null, indexed|
-|`movie_id`|integer|not null|
+|`list_id`|integer|not null, indexed, foreign key|
+|`movie_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- `list_id` references `myList`
+- `list_id` references `my_list`
 - `movie_id` references `movies`
 - index on `list_id`
 
@@ -54,8 +54,8 @@
 |column name|data type| details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`user_id`|integer|not null, indexed|
-|`movie_id`|integer|not null, indexed|
+|`user_id`|integer|not null, indexed, foreign key|
+|`movie_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - `user_id` references `users`
