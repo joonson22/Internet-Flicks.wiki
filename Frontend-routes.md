@@ -16,11 +16,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `SessionForm`
   * `/users/:userId`
     * `ProfileComponent`
-  * `/users/:userId/myList`
+  * `/myList`
     * `MyListIndex`
       * `MyListIndexItem`
- * `/users/:userId/myList/edit`
-      * `MyListForm`
   * `/movies/:movieId`
     * `MovieShow`
   * `/movies`
