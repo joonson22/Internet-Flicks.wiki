@@ -1,8 +1,8 @@
-Welcome to Netflix wiki!
+Welcome to Internet Flicks wiki!
 
-# Netflix Design Documents
+# Internet Flicks Design Documents
 
-[Netflix live](https://internet-flicks.herokuapp.com/?#/)
+[Internet Flicks live](https://internet-flicks.herokuapp.com/?#/)
   * [MVP List](https://github.com/joonson22/Netflix/wiki/MVP-List)
   * [Schema](https://github.com/joonson22/Netflix/wiki/Schema)
   * [Sample State](https://github.com/joonson22/Netflix/wiki/Sample-State)
