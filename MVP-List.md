@@ -1,4 +1,4 @@
-Netflix, a Netflix clone, is a video streaming platform that hosts movies for users to watch and allows them to create a personalized list of movies
+Internet Flicks, a Netflix clone, is a video streaming platform that hosts movies for users to watch and allows them to create a personalized list of movies
 ### 1. Hosting on Heroku 
 ### 2. New account creation, login, and guest/demo login (2 days)
   * Users can sign up, sign in, log out
