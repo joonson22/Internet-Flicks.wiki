@@ -18,7 +18,7 @@
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`title`|string|not null, indexed|
-|`genre`|string|not null|
+|`genre`|string|not null, indexed|
 |`body`|string|not null|
 |`year`|integer|not null|
 |`length`|integer|not null|
@@ -26,6 +26,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - index on `title`
+- index on `genre`
 
 
 ## `my_list`
