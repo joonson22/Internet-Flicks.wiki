@@ -21,7 +21,6 @@
 |`genre`|string|not null, indexed|
 |`body`|string|not null|
 |`year`|integer|not null|
-|`length`|integer|not null|
 |`rating`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
